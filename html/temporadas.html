@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Temporadas — GMC México</title>
+  <link rel="stylesheet" href="../css/temporadas.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand-logo"><img src="../images/Logo_GMC.png" alt="GMC México"></a>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+      <ul class="nav-links">
+        <li><a href="../html/nosotros.html">Nosotros</a></li>
+        <li><a href="../html/temporadas.html" class="active">Temporadas</a></li>
+        <li><a href="../html/capacitacion.html">Capacitación</a></li>
+        <li><a href="../html/contacto.html">Contacto</a></li>
+      </ul>
+      <a href="../html/contacto.html" class="btn btn-yellow nav-cta-desktop">Quiero material</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="container page-hero-inner">
+      <h1>Todas nuestras temporadas</h1>
+      <p>Cada temporada trae una enseñanza bíblica, mímicas con coreografía, manualidades y juegos. Elige una y encuentra todo en un solo lugar.</p>
+    </div>
+  </section>
+
+  <section class="seasons-catalog">
+    <div class="container">
+      <div class="filter-bar reveal">
+        <span class="filter-label">Ver:</span>
+        <button class="filter-btn active" data-filter="all">Todas</button>
+        <button class="filter-btn" data-filter="2026">[2026]</button>
+        <button class="filter-btn" data-filter="2025">[2025]</button>
+        <button class="filter-btn" data-filter="2024">[2024]</button>
+        <button class="filter-btn" data-filter="anteriores">Anteriores</button>
+      </div>
+
+      <article class="featured-season reveal-scale" data-year="2026">
+        <div class="media-placeholder featured-cover"><span>[Arte de la temporada actual]</span></div>
+        <div class="featured-body">
+          <span class="badge-live"><span class="pulse-ring"></span> TEMPORADA ACTUAL</span>
+          <h2>[Nombre de la temporada. año]</h2>
+          <p>[Dos líneas sobre la temática y la verdad bíblica que enseña.]</p>
+          <div class="tag-list">
+            <span class="tag">Enseñanza</span><span class="tag">Mímicas</span><span class="tag">Manualidades</span><span class="tag">Juegos</span>
+          </div>
+          <a href="#dentro-temporada" class="btn btn-yellow">Entrar a la temporada</a>
+        </div>
+      </article>
+
+      <h2 class="subsection-title reveal">Temporadas anteriores</h2>
+      <div class="seasons-grid">
+        <article class="season-card reveal stagger-1" data-year="2025">
+          <div class="media-placeholder card-cover"><span>[Portada 2025]</span></div>
+          <div class="card-body">
+            <span class="card-year">[Año] · 2025</span>
+            <h3>[Nombre de la temporada]</h3>
+            <div class="tag-list"><span class="tag">Enseñanza</span><span class="tag">Mímicas</span><span class="tag">Manualidades</span><span class="tag">Juegos</span></div>
+          </div>
+        </article>
+        <article class="season-card reveal stagger-2" data-year="2024">
+          <div class="media-placeholder card-cover"><span>[Portada 2024]</span></div>
+          <div class="card-body">
+            <span class="card-year">[Año] · 2024</span>
+            <h3>[Nombre de la temporada]</h3>
+            <div class="tag-list"><span class="tag">Enseñanza</span><span class="tag">Mímicas</span><span class="tag">Manualidades</span><span class="tag">Juegos</span></div>
+          </div>
+        </article>
+        <article class="season-card reveal stagger-3" data-year="anteriores">
+          <div class="media-placeholder card-cover"><span>[Portada 2023]</span></div>
+          <div class="card-body">
+            <span class="card-year">[Año] · 2023</span>
+            <h3>[Nombre de la temporada]</h3>
+            <div class="tag-list"><span class="tag">Enseñanza</span><span class="tag">Mímicas</span><span class="tag">Manualidades</span><span class="tag">Juegos</span></div>
+          </div>
+        </article>
+        <article class="season-card reveal stagger-4" data-year="anteriores">
+          <div class="media-placeholder card-cover"><span>[Portada 2022]</span></div>
+          <div class="card-body">
+            <span class="card-year">[Año] · 2022</span>
+            <h3>[Nombre de la temporada]</h3>
+            <div class="tag-list"><span class="tag">Enseñanza</span><span class="tag">Mímicas</span><span class="tag">Manualidades</span><span class="tag">Juegos</span></div>
+          </div>
+        </article>
+        <article class="season-card reveal stagger-5" data-year="anteriores">
+          <div class="media-placeholder card-cover"><span>[Portada 2021]</span></div>
+          <div class="card-body">
+            <span class="card-year">[Año] · 2021</span>
+            <h3>[Nombre de la temporada]</h3>
+            <div class="tag-list"><span class="tag">Enseñanza</span><span class="tag">Mímicas</span><span class="tag">Manualidades</span><span class="tag">Juegos</span></div>
+          </div>
+        </article>
+        <article class="season-card reveal stagger-6" data-year="anteriores">
+          <div class="media-placeholder card-cover"><span>[Portada 2020]</span></div>
+          <div class="card-body">
+            <span class="card-year">[Año] · 2020</span>
+            <h3>[Nombre de la temporada]</h3>
+            <div class="tag-list"><span class="tag">Enseñanza</span><span class="tag">Mímicas</span><span class="tag">Manualidades</span><span class="tag">Juegos</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="dentro-temporada" class="inside-season">
+    <div class="container">
+      <div class="inside-header reveal">
+        <span class="inside-eyebrow">Dentro de cada temporada</span>
+        <h2>Así se ve la página de una temporada</h2>
+      </div>
+      <div class="modules-grid">
+        <article class="module-card reveal stagger-1">
+          <div class="module-icon">📖</div>
+          <h3>Enseñanza</h3>
+          <p>Las lecciones de la temporada, listas para descargar.</p>
+          <a href="#" class="module-link">[Descargar lecciones] →</a>
+        </article>
+        <article class="module-card reveal stagger-2">
+          <div class="module-icon">🎵</div>
+          <h3>Mímicas</h3>
+          <p>Videos de coreografía para que los niños aprendan cantando y moviéndose.</p>
+          <a href="#" class="module-link">[Ver videos en YouTube] →</a>
+        </article>
+        <article class="module-card reveal stagger-3">
+          <div class="module-icon">✂️</div>
+          <h3>Manualidades</h3>
+          <p>Una actividad creativa por lección, con instrucciones y moldes.</p>
+          <a href="#" class="module-link">[Descargar manualidades] →</a>
+        </article>
+        <article class="module-card reveal stagger-4">
+          <div class="module-icon">🎯</div>
+          <h3>Juegos</h3>
+          <p>Dinámicas para reforzar lo aprendido en cada clase.</p>
+          <a href="#" class="module-link">[Ver juegos] →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-red">
+    <div class="floating-shape shape-1"></div>
+    <div class="container cta-red-inner reveal">
+      <h2>¿Buscas una temporada en especial?</h2>
+      <p>Escríbenos y te ayudamos a encontrar o pedir el material.</p>
+      <a href="../html/contacto.html" class="btn btn-white">[Correo o WhatsApp de contacto]</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta"><span class="footer-pill">[Redes sociales]</span><span>[Ciudad, México]</span></div>
+      <p>© GMC México - Global Mission Childrens</p>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.querySelector('.navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 24));
+    document.querySelector('.nav-toggle').addEventListener('click', () => document.querySelector('.nav-links').classList.toggle('open'));
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal, .reveal-scale').forEach(el => observer.observe(el));
+
+    // Filtro interactivo con animación
+    const btns = document.querySelectorAll('.filter-btn');
+    const items = document.querySelectorAll('[data-year]');
+    btns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        btns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const target = btn.dataset.filter;
+        items.forEach(item => {
+          const match = target === 'all' || item.dataset.year === target;
+          item.classList.toggle('is-hidden', !match);
+          if (match) item.style.animation = 'popIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) both';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

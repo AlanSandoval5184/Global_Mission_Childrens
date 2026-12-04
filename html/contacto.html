@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto — GMC México</title>
+  <link rel="stylesheet" href="../css/contacto.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand-logo"><img src="../images/Logo_GMC.png" alt="GMC México"></a>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+      <ul class="nav-links">
+        <li><a href="../html/nosotros.html">Nosotros</a></li>
+        <li><a href="../html/temporadas.html">Temporadas</a></li>
+        <li><a href="../html/capacitacion.html">Capacitación</a></li>
+        <li><a href="../html/contacto.html" class="active">Contacto</a></li>
+      </ul>
+      <a href="#formulario" class="btn btn-yellow nav-cta-desktop">Quiero material</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="container page-hero-inner">
+      <h1>Hablemos</h1>
+      <p>Pide información, envía una propuesta o regístrate. Estamos para servirte.</p>
+    </div>
+  </section>
+
+  <section class="contact-directory">
+    <div class="container directory-grid">
+      <div class="staff-column reveal-left">
+        <div class="media-placeholder staff-photo"><span>[Foto del staff principal]</span></div>
+        <p class="staff-caption">[Nombres y cargos del equipo principal]</p>
+      </div>
+
+      <div class="channels-grid">
+        <article class="channel-card reveal stagger-1">
+          <h3>Información</h3>
+          <p>Para pedir información de materiales y temporadas.</p>
+          <a href="mailto:informacion@gmc.org" class="channel-link">[informacion@gmc.org]</a>
+        </article>
+        <article class="channel-card reveal stagger-2">
+          <h3>Registro</h3>
+          <p>Para registrarte en capacitaciones y eventos.</p>
+          <a href="mailto:registro@gmc.org" class="channel-link">[registro@gmc.org]</a>
+        </article>
+        <article class="channel-card reveal stagger-3">
+          <h3>Teléfonos</h3>
+          <p>[Nombre]: [000 000 0000]</p>
+          <p>[Nombre]: [000 000 0000]</p>
+          <p class="whatsapp-line">WhatsApp: [000 000 0000]</p>
+        </article>
+        <article class="channel-card reveal stagger-4">
+          <h3>Propuestas</h3>
+          <p>Para enviar propuestas, alianzas o ideas.</p>
+          <a href="mailto:propuestas@gmc.org" class="channel-link">[propuestas@gmc.org]</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="formulario" class="contact-form-section">
+    <div class="container form-container reveal">
+      <h2>Escríbenos un mensaje</h2>
+      <form id="gmcContactForm" class="gmc-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+          </div>
+          <div class="form-group">
+            <label for="correo">Correo</label>
+            <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="asunto">Asunto</label>
+          <select id="asunto" name="asunto">
+            <option value="Pedir información">Pedir información</option>
+            <option value="Registro a capacitación">Registro a capacitación</option>
+            <option value="Propuesta o alianza">Propuesta o alianza</option>
+            <option value="Otro">Otro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos en qué podemos ayudarte" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-dark btn-submit">Enviar mensaje</button>
+        <div id="formSuccess" class="form-toast" aria-live="polite">
+          ¡Gracias por escribirnos! Tu mensaje ha sido recibido por el equipo de GMC México.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer footer-dark">
+    <div class="container footer-inner">
+      <div class="footer-meta"><span class="footer-pill">[Redes sociales]</span><span>[Ciudad, México]</span></div>
+      <p>© GMC México Global Mission Childrens</p>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.querySelector('.navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 24));
+    document.querySelector('.nav-toggle').addEventListener('click', () => document.querySelector('.nav-links').classList.toggle('open'));
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal, .reveal-left').forEach(el => observer.observe(el));
+
+    const form = document.getElementById('gmcContactForm');
+    const toast = document.getElementById('formSuccess');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      toast.classList.add('show');
+      form.reset();
+      setTimeout(() => toast.classList.remove('show'), 5000);
+    });
+  </script>
+</body>
+</html>

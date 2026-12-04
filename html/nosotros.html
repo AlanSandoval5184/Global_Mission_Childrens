@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros — GMC México</title>
+  <link rel="stylesheet" href="../css/nosotros.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand-logo"><img src="../images/Logo_GMC.png" alt="GMC México"></a>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+      <ul class="nav-links">
+        <li><a href="../html/nosotros.html" class="active">Nosotros</a></li>
+        <li><a href="../html/temporadas.html">Temporadas</a></li>
+        <li><a href="../html/capacitacion.html">Capacitación</a></li>
+        <li><a href="../html/contacto.html">Contacto</a></li>
+      </ul>
+      <a href="../html/contacto.html" class="btn btn-yellow nav-cta-desktop">Quiero material</a>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="container page-hero-inner">
+      <h1>Conoce el movimiento GMC</h1>
+      <p>Global Mission Childrens: una misión para que cada niño conozca a Jesús y, a través de él, su familia también.</p>
+    </div>
+  </section>
+
+  <section class="missionaries-section">
+    <div class="container missionaries-grid">
+      <div class="media-placeholder missionaries-photo reveal-left"><span>[Foto de los misioneros]</span></div>
+      <div class="missionaries-text reveal-right">
+        <span class="greeting-eyebrow">UN SALUDO DE LOS MISIONEROS</span>
+        <h2>[Título del saludo]</h2>
+        <blockquote class="greeting-quote">
+          [Aquí va el saludo de los misioneros en sus propias palabras: quiénes son, cómo comenzó su llamado y qué desean para los niños y maestros de México.]
+        </blockquote>
+        <div class="missionary-signature">
+          <strong>[Nombre(s) de los misioneros]</strong>
+          <span>[Cargo o ministerio]</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vision-dark">
+    <div class="container vision-inner reveal">
+      <h2>Nuestra visión</h2>
+      <p>Que cada niño tenga la oportunidad de conocer a Jesús, que su vida sea transformada y que, por medio de ese niño, el mensaje de salvación llegue a toda su familia.</p>
+    </div>
+  </section>
+
+  <section class="movement-section">
+    <div class="container">
+      <div class="movement-header reveal">
+        <span class="movement-eyebrow">Qué es el movimiento GMC</span>
+        <h2>Una misión que se multiplica</h2>
+      </div>
+      <div class="values-grid">
+        <article class="value-card reveal stagger-1">
+          <div class="value-icon">🌱</div>
+          <h3>Raíces</h3>
+          <p>Nace del trabajo y la visión de misioneros coreanos que impulsaron esta misión para llevar el Evangelio a las nuevas generaciones.</p>
+        </article>
+        <article class="value-card reveal stagger-2">
+          <div class="value-icon">🎨</div>
+          <h3>Creatividad</h3>
+          <p>Cada año presentamos una temporada nueva, con materiales bíblicos, canciones y actividades que despiertan el interés de los niños.</p>
+        </article>
+        <article class="value-card reveal stagger-3">
+          <div class="value-icon">🌎</div>
+          <h3>Multiplicación</h3>
+          <p>Formamos maestros de varios estados y países para que compartan lo aprendido con otros en sus ciudades e iglesias.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="world-section">
+    <div class="container">
+      <div class="world-header reveal">
+        <h2>GMC en el mundo</h2>
+        <p>[Breve texto sobre dónde trabaja GMC: países, estados o iglesias que forman parte del movimiento.]</p>
+      </div>
+      <div class="media-placeholder world-map reveal-scale"><span>[Mapa o fotos de GMC en distintos lugares]</span></div>
+    </div>
+  </section>
+
+  <section class="cta-green">
+    <div class="floating-shape shape-1"></div>
+    <div class="container cta-inner reveal">
+      <h2>Sé parte de esta misión</h2>
+      <p>Capacítate, pide material o escríbenos.</p>
+      <div class="cta-actions">
+        <a href="../html/capacitacion.html" class="btn btn-white">Ver capacitaciones</a>
+        <a href="../html/contacto.html" class="btn btn-outline-white">Contacto</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta"><span class="footer-pill">[Redes sociales]</span><span>[Ciudad, México]</span></div>
+      <p>© GMC México - Global Mission Childrens</p>
+    </div>
+  </footer>
+
+  <script>
+    const navbar = document.querySelector('.navbar');
+    window.addEventListener('scroll', () => navbar.classList.toggle('scrolled', window.scrollY > 24));
+    document.querySelector('.nav-toggle').addEventListener('click', () => document.querySelector('.nav-links').classList.toggle('open'));
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
